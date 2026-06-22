@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1440px;
+    margin: 0 auto;
+
+    background-color: #1C1C1C;
+    color: #ffffff;
+}
+
+header{
+display: flex;
+align-items: center;
+justify-content: space-around;
+
+
+}
+
+header ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    gap: 20px;
+    list-style: none;
+}
+
+header button{
+    width:165px ;
+    height: 49px;
+    background-color: rgb(248, 99, 13);
+    border: none;
+    color: rgb(236, 21, 21);
+    border-radius: 5px;
+}
